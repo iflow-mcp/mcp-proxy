@@ -1,5 +1,5 @@
 [project]
-name = "mcp-proxy"
+name = "iflow-mcp_mcp-proxy"
 description = "A MCP server which proxies requests to a remote MCP server over SSE transport."
 authors = [{ name = "Sergey Parfenyuk", email = "sergey.parfenyuk@gmail.com" }]
 license = { file = "LICENSE" }
@@ -26,7 +26,7 @@ classifiers = [
     "Topic :: Utilities",
     "Typing :: Typed",
 ]
-version = "0.10.0"
+version = "0.10.10"
 requires-python = ">=3.10"
 dependencies = ["httpx-auth>=0.22.0", "mcp>=1.17.0", "uvicorn>=0.34.0"]
 
